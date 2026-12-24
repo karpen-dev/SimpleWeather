@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    "allowJs": true,
+    "checkJs": true,
+    "noEmit": true,
+    "target": "ES5",
+    "lib": ["ES5"],
+    "module": "commonjs",
+    "strict": true,
+    "types": ["jstobukkit-types"]
+  },
+  "include": ["src/**/*.js"]
+}

@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="4cf49630-57bd-4c3c-a770-c5c376e89f07" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/weather.js" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "karpen-dev"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/karpen-dev/SimpleWeather.git",
+    "accountId": "4f2393a9-92c3-4554-a955-21607135abf7"
+  }
+}]]></component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0733021843269923" />
+      <entry key="MS500" value="1.5929572497054738" />
+      <entry key="S2" value="1.8775176204704218" />
+      <entry key="S5" value="1.9490789439104805" />
+      <entry key="S10" value="1.9742069061892809" />
+      <entry key="S30" value="2.0339789587514057" />
+      <entry key="S60" value="3.270286691851151" />
+      <entry key="M2" value="9.475187963944594" />
+      <entry key="M5" value="25.111288195716494" />
+      <entry key="M10" value="37.397589856074504" />
+      <entry key="M15" value="43.52013222952892" />
+      <entry key="M30" value="51.42035926869261" />
+      <entry key="H1" value="56.299624522116495" />
+      <entry key="H2" value="59.03549827671701" />
+      <entry key="H4" value="60.48754324771705" />
+      <entry key="D1" value="61.743581837314764" />
+      <entry key="W1" value="61.96326052309522" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="6.807518438276816E-179" />
+      <entry key="S2" value="2.8724151361976445E-45" />
+      <entry key="S5" value="1.5251019719982993E-18" />
+      <entry key="S10" value="1.2349501900879646E-9" />
+      <entry key="S30" value="0.0010728767002168532" />
+      <entry key="S60" value="0.03275479659861821" />
+      <entry key="M2" value="0.18098286272080621" />
+      <entry key="M5" value="0.5047251913746477" />
+      <entry key="M10" value="0.7104401391916476" />
+      <entry key="M15" value="0.7961929488649183" />
+      <entry key="M30" value="0.8922964467400492" />
+      <entry key="H1" value="0.9446144434318425" />
+      <entry key="H2" value="0.9719127756295014" />
+      <entry key="H4" value="0.9858563666323314" />
+      <entry key="D1" value="0.9976287146533422" />
+      <entry key="W1" value="0.9996609001793099" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9583975384148492" />
+      <entry key="MS500" value="1.5540072946220183" />
+      <entry key="S2" value="1.8656243608154706" />
+      <entry key="S5" value="1.9441043730919356" />
+      <entry key="S10" value="1.9716814534154832" />
+      <entry key="S30" value="2.034111143528938" />
+      <entry key="S60" value="3.301254682520194" />
+      <entry key="M2" value="9.651936098377197" />
+      <entry key="M5" value="25.610923966500216" />
+      <entry key="M10" value="38.10412341423213" />
+      <entry key="M15" value="44.31325930275281" />
+      <entry key="M30" value="52.31082060926469" />
+      <entry key="H1" value="57.24322697224742" />
+      <entry key="H2" value="60.00687840962241" />
+      <entry key="H4" value="61.47312619889621" />
+      <entry key="D1" value="62.74116395792746" />
+      <entry key="W1" value="62.9629147413507" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 5,
+  "fromUser": false
+}]]></component>
+  <component name="ProjectId" id="3NugmBM290tCI6UievZa8KuYfe7" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "main",
+    "ignore.virus.scanning.warn.message": "true",
+    "kotlin-language-version-configured": "true",
+    "nodejs_package_manager_path": "npm",
+    "ts.external.directory.path": "C:\\Users\\chino\\IdeaProjects\\SimpleWeather\\TS\\node_modules\\typescript\\lib"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-20b81b3600b3-intellij.indexing.shared.core-IU-263.8311.190" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="4cf49630-57bd-4c3c-a770-c5c376e89f07" name="Changes" comment="" />
+      <created>1798102522496</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1798102522496</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
